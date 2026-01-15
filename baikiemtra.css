@@ -63,4 +63,5 @@ a {
     text-align: center;
     position: relative;
     bottom: 1;
+    border-radius: 15px;
 }
